@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-primary: "Sora", sans-serif;
+
+  --blue-600: hsl(214, 100%, 55%);
+  --blue-400: hsl(210, 100%, 65%);
+  --red-500: hsl(354, 63%, 57%);
+  --green-500: hsl(140, 63%, 57%);
+  --yellow-400: hsl(49, 85%, 70%);
+}
+
+body{
+  font-family: var(--font-primary);
+}
